@@ -1,0 +1,110 @@
+# =========================================
+# Unity & Visual Studio .gitignore
+# Última atualização: 2025
+# =========================================
+
+# --- Unity gerado automaticamente ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Oo]ut/
+[Oo]cclusion[Cc]ulling/
+[Uu]nityGenerated/
+sysinfo.txt
+
+# --- Cache de pacotes e dados do editor ---
+/Assets/AssetStoreTools*
+/Assets/StreamingAssets/aa/*
+/Assets/Plugins/Editor/JetBrains*
+/Assets/Plugins/Editor/Rider*
+/Assets/Plugins/Editor/VSCode*
+/Assets/Plugins/Editor/VisualStudio*
+/Assets/Plugins/Editor/Resharper*
+
+# --- Versões antigas do cache ---
+/Assets/Plugins/Editor/JetBrains*
+/Assets/Plugins/Editor/VisualStudio*
+/Assets/Plugins/Editor/VSCode*
+/Assets/Plugins/Editor/Resharper*
+/Assets/Plugins/Editor/Rider*
+
+# --- Cache do Addressables ---
+/Assets/AddressableAssetsData/*/*.bin*
+/Assets/AddressableAssetsData/*/*.json
+/Assets/AddressableAssetsData/link.xml
+
+# --- Backup do CrashReports ---
+/CrashReports/
+
+# --- Builds geradas ---
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.ipa
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+*.xcuserdata/
+*.dSYM.zip
+*.dSYM/
+
+# --- Configurações de IDE ---
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# --- Outros ---
+*.DS_Store
+*.Thumbs.db
+*.swp
+*.tmp
+*.bak
+*.orig
+*.patch
+*.meta~*
+*.log
+*.trace
+
+# --- Cache do Collaborate (antigo) ---
+/CollabCache/
+
+# --- Cache do Package Manager ---
+/Packages/packages-lock.json
+
+# --- Configurações do sistema ---
+/Desktop.ini
+/.DS_Store
+/.Spotlight-V100
+/.Trashes
+ehthumbs.db
+Icon?
+._*
+
+# --- Configurações do Rider/JetBrains ---
+/.idea/
+/*.sln.iml
+/.fleet/
+
+# --- Builds WebGL ---
+/Builds/WebGL/
+/Builds/WebGL-Dev/
