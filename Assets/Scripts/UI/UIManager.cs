@@ -4,6 +4,9 @@ using UnityEngine;
 
 public class UIManager : MonoBehaviour
 {
+    [Header("Refêrencias")]
+    [SerializeField] private GameManager gameManager;
+
     [Header("HUD Elements")]
     [SerializeField] private TextMeshProUGUI scoreText;
     [SerializeField] private TextMeshProUGUI levelText;
@@ -145,6 +148,8 @@ public class UIManager : MonoBehaviour
 
     public void OnMainMenuButton()
     {
+        gameManager.ResetGameState();
+        gameManager.currentState = GameState.Menu;
         UnityEngine.SceneManagement.SceneManager.LoadScene("MenuScene");
     }
 }

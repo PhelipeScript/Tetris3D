@@ -26,6 +26,8 @@ public class MenuManager : MonoBehaviour
         // Carregar configurações salvas
         LoadSettings();
 
+        AudioManager.Instance?.PlayMusic();
+
         // Configurar listeners dos sliders
         if (masterVolumeSlider != null)
             masterVolumeSlider.onValueChanged.AddListener(OnMasterVolumeChanged);

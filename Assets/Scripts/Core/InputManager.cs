@@ -25,7 +25,7 @@ public class InputManager : MonoBehaviour
 
     private void Update()
     {
-        bool canPlay = gameManager != null && gameManager.CurrentState == GameState.Playing;
+        bool canPlay = gameManager != null && gameManager.currentState == GameState.Playing;
 
         // Pause
         if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.P))

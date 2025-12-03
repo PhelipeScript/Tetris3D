@@ -29,8 +29,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Material ghostMaterial;
 
     // Estado do jogo 
-    private GameState currentState = GameState.Playing;
-    public GameState CurrentState => currentState;
+    public GameState currentState = GameState.Playing;
     private Tetromino activeTetromino;
     private Tetromino ghostTetromino; // preview de onde vai cair
     private Tetromino heldTetromino;
@@ -478,10 +477,8 @@ public class GameManager : MonoBehaviour
         if (uiManager != null) uiManager.ShowGameOverPanel(score);
     }
 
-    private void RestartGame()
+    public void ResetGameState()
     {
-        if (currentState != GameState.GameOver && currentState != GameState.Paused) return;
-
         AudioManager.Instance?.ToggleMusicPause(false);
         grid.ClearGrid();
 
@@ -506,7 +503,13 @@ public class GameManager : MonoBehaviour
             uiManager.UpdateHoldPiecePreview(null);
             UpdateUI();
         }
+    }
 
+    private void RestartGame()
+    {
+        if (currentState != GameState.GameOver && currentState != GameState.Paused) return;
+
+        ResetGameState();
         SpawnNewTetromino();
     }
 

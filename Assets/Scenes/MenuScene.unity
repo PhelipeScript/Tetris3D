@@ -577,6 +577,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 134172228}
   m_CullTransparentMesh: 1
+--- !u!1 &168488238
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 168488239}
+  - component: {fileID: 168488240}
+  m_Layer: 5
+  m_Name: MenuPanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &168488239
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 168488238}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1686771067}
+  - {fileID: 1387473694}
+  m_Father: {fileID: 1526032213}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &168488240
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 168488238}
+  m_CullTransparentMesh: 1
 --- !u!1 &185850056
 GameObject:
   m_ObjectHideFlags: 0
@@ -7619,7 +7665,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1387473693}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -7628,7 +7674,7 @@ RectTransform:
   - {fileID: 223832843}
   - {fileID: 1999240379}
   - {fileID: 273704728}
-  m_Father: {fileID: 1526032213}
+  m_Father: {fileID: 168488239}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -8194,8 +8240,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 693328602}
-  - {fileID: 1686771067}
-  - {fileID: 1387473694}
+  - {fileID: 168488239}
   - {fileID: 497692430}
   - {fileID: 1864680518}
   m_Father: {fileID: 0}
@@ -8404,6 +8449,103 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1540308934}
   m_CullTransparentMesh: 1
+--- !u!1 &1579904331
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1579904333}
+  - component: {fileID: 1579904332}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1579904332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1579904331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e45525ee48e172f43b3c876211db9908, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  music:
+    name: BackgroundMusic
+    clip: {fileID: 8300000, guid: bff4918d5121bb3469576a580377d41f, type: 3}
+    volume: 0.7
+    pitch: 0.3
+    loop: 1
+    source: {fileID: 0}
+  soundEffects:
+  - name: Move
+    clip: {fileID: 8300000, guid: 24ad9d4fa4487d54dbfd789fe29494e4, type: 3}
+    volume: 0.3
+    pitch: 0.3
+    loop: 0
+    source: {fileID: 0}
+  - name: Rotate
+    clip: {fileID: 8300000, guid: 1f25911b4d15b1842b331e59ef455a3a, type: 3}
+    volume: 0.4
+    pitch: 0.3
+    loop: 0
+    source: {fileID: 0}
+  - name: Drop
+    clip: {fileID: 8300000, guid: 79629e1904070994e8a94d54fe331b40, type: 3}
+    volume: 0.5
+    pitch: 0.3
+    loop: 0
+    source: {fileID: 0}
+  - name: LineClear
+    clip: {fileID: 8300000, guid: 0285a15b9ed8df44c9f835330911719c, type: 3}
+    volume: 0.6
+    pitch: 0.3
+    loop: 0
+    source: {fileID: 0}
+  - name: Tetris
+    clip: {fileID: 8300000, guid: e589d60759da9df4ba1093d91b3b7956, type: 3}
+    volume: 0.8
+    pitch: 0.3
+    loop: 0
+    source: {fileID: 0}
+  - name: LevelUp
+    clip: {fileID: 8300000, guid: 4ea4bcf1c6725dc42b6edba74f67403f, type: 3}
+    volume: 0.7
+    pitch: 0.3
+    loop: 0
+    source: {fileID: 0}
+  - name: GameOver
+    clip: {fileID: 8300000, guid: 66c68d7ad53442749be9b8457c7f678a, type: 3}
+    volume: 0.6
+    pitch: 0.3
+    loop: 0
+    source: {fileID: 0}
+  masterVolume: 1
+  musicVolume: 0.7
+  sfxVolume: 1
+--- !u!4 &1579904333
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1579904331}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 100, y: 5, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1624544570
 GameObject:
   m_ObjectHideFlags: 0
@@ -8504,12 +8646,12 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1686771066}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1526032213}
+  m_Father: {fileID: 168488239}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
@@ -9454,7 +9596,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cba94938d341d7a4b9a0033f65c2a22c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  mainMenuPanel: {fileID: 1526032212}
+  mainMenuPanel: {fileID: 168488238}
   optionsPanel: {fileID: 497692429}
   controlsPanel: {fileID: 1864680517}
   masterVolumeSlider: {fileID: 590204535}
@@ -11449,3 +11591,4 @@ SceneRoots:
   - {fileID: 1526032213}
   - {fileID: 670497669}
   - {fileID: 1854356529}
+  - {fileID: 1579904333}
